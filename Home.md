@@ -7,7 +7,6 @@ Spot Puppy was a robot designed for a competition in the UK called PiWars. He wa
 For this reason, this package not only contains some pre build algorithms for controlling a robot, but also allows easy extension to the code to improve upon its capabilities. It also allows custom sensors and servo controllers to be used, meaning that it can in theory be run on all sorts of quadruped with different components.
 ## Getting Started
 1. [[Try building a robot|Building A Robot]]
-2. [[Run pre made walking algorithms on your robot|Using Built In Quadrupeds]]
-3. [[Code your own walking algorithms|Custom Walking Algorithms]]
-4. [[Use an unsupported rotation sensor|Rotation Sensors]]
-5. [[Use an unsupported servo controller|Servo Controllers]]
+2. [[Code your own walking algorithms|Custom Walking Algorithms]]
+3. [[Use an unsupported rotation sensor|Rotation Sensors]]
+4. [[Use an unsupported servo controller|Servo Controllers]]
