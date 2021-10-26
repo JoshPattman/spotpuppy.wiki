@@ -1,4 +1,4 @@
-# Welcome to the Spot-Puppy-Lib wiki!
+# Welcome to the `spotpuppy` wiki!
 ## This package is still in development
 This package is still in alpha development so is probably full of bugs. If you find any, please feel free to raise an issue!
 ## What does this package do
