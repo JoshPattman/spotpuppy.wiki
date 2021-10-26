@@ -2,7 +2,7 @@
 ## This package is still in development
 This package is still in alpha development so is probably full of bugs. If you find any, please feel free to raise an issue!
 ## What does this package do
-Spot Puppy was a robot designed for a competition in the UK called PiWars. He was a 4 legged walking robot designed to dynamically balance (in a similar fashion to Spot Mini from Boston Dynamics). After the competition the conde continues to evolve, and now (after many versions) the code became less about controlling one robot, and more about a reusable quadruped control system that could be easily extended for many use cases.
+Spot Puppy was a robot designed for a competition in the UK called PiWars. He was a 4 legged walking robot designed to dynamically balance (in a similar fashion to Spot Mini from Boston Dynamics). After the competition the code continued to evolve, and now (after many versions) has become less about controlling one robot, and more about a reusable quadruped control framework that could be easily extended for many use cases.
 <br/><br/>
 For this reason, this package not only contains some pre build algorithms for controlling a robot, but also allows easy extension to the code to improve upon its capabilities. It also allows custom sensors and servo controllers to be used, meaning that it can in theory be run on all sorts of quadruped with different components.
 ## Getting Started
