@@ -1,1 +1,5 @@
-TODO: WRITE STUFF
+## How custom algorithms work
+A program using spot puppy code has 2 main parts:
+* The custom `quadruped` - This is a class that has been extended from `spotpuppy.models.quadruped_base.quadruped`. It has overridden methods that contain custom functionality to convert high level control signals (eg `robot.is_trotting = true`) to lower level leg position control signals (eg `self.set_leg(0, [0, 5, 0])`)
+* The custom control code - This is a program to send high level control signals to our custom `quadruped` (eg telling it to sit, start trotting, etc). It is the part of the program that contains RC parsing, computer vision, or lidar navigation.
+The aim of `spotpuppy` is to make the custom control code not have to be any more complex than if it were controlling a much simpler robot (with wheels for instance), and to make it easy to use the same custom `quadruped` for many applications
