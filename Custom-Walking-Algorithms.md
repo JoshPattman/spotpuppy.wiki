@@ -6,7 +6,7 @@ The aim of `spotpuppy` is to make the custom control code not have to be any mor
 
 ## Custom quadruped example
 Below is an example of a custom quadruped that squats, does unbalanced trotting, and simple push ups. Notice how it has no reference to particular hardware and could be theoretically used on any robot:
-```
+```python
 from spotpuppy.models import quadruped_base
 import math, time
 
@@ -20,7 +20,6 @@ class quadruped(quadruped_base.quadruped):
     def _on_update(self):
         # posses is a list of four np.array() with x, y, z positions relative to the shoulder of each leg
         posses = self._calculate_still_positions()
-        self.quad_controller.body_rotation = self.current_rotation
         o = [1,-1,-1,1]
         c = math.sin(time.time()*5)
         for l in range(4):
@@ -37,7 +36,7 @@ class quadruped(quadruped_base.quadruped):
 ```
 
 And Below is an example script using that quadruped to perform press ups forever:
-```
+```python
 import time
 from spotpuppy.servo.servokit_servo_controller import controller
 from spotpuppy.utils import json_serialiser
