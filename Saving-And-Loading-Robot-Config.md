@@ -8,7 +8,7 @@ This file contains json for 4 legs: `FL`, `FR`, `BL`, `BR` (F means front, B mea
 
 ## Example code for creating / saving a model then loading it again
 
-```
+```python
 from spotpuppy.utils import json_serialiser
 from spotpuppy.models import basic_quadruped
 
