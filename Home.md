@@ -1,12 +1,12 @@
 # Welcome to the `spotpuppy` wiki!
+
 ## This package is still in development
 This package is still in alpha development so is probably full of bugs. If you find any, please feel free to raise an issue!
+
 ## What does this package do
-Spot Puppy was a robot designed for a competition in the UK called PiWars. He was a 4 legged walking robot designed to dynamically balance (in a similar fashion to Spot Mini from Boston Dynamics). After the competition the code continued to evolve, and now (after many versions) has become less about controlling one robot, and more about a reusable quadruped control framework that could be easily extended for many use cases.
-<br/><br/>
-For this reason, this package not only contains some pre build algorithms for controlling a robot, but also allows easy extension to the code to improve upon its capabilities. It also allows custom sensors and servo controllers to be used, meaning that it can in theory be run on all sorts of quadruped with different components.
+The `spotpuppy` package is designed to abstract many of the complexities of programming a dynamically balanced quadrupedal robot, whilst still giving the developer fine control over the robots motion.
+
+For example, instead of working in joint rotations or foot coordinates, you can set a leg's state by adding vectors together. This allows for more readable and understandable code, and helps the developer focus on the important aspects of their robot.
+
 ## Getting Started
-1. [[Try building a robot|Building A Robot]]
-2. [[Code your own walking algorithms|Custom Walking Algorithms]]
-3. [[Use an unsupported rotation sensor|Rotation Sensors]]
-4. [[Use an unsupported servo controller|Servo Controllers]]
+1. [[Learn about spotpuppy quadrupeds|spotpuppy Quadrupeds]]
