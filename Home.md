@@ -10,3 +10,4 @@ For example, instead of working in joint rotations or foot coordinates, you can 
 
 ## Getting Started
 1. [[Learn about spotpuppy quadrupeds|spotpuppy Quadrupeds]]
+2. [See an example of usage of a quadruped](https://github.com/JoshPattman/spotpuppy-trot)
